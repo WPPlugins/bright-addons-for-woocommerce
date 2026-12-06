@@ -1,0 +1,23 @@
+body.bafw-tabs { --bafw-tabs: #6a4dff; }
+/* Shared: tab list and icons (classic tabs and the Product Details block) */
+body.bafw-tabs .woocommerce-tabs ul.tabs, body.bafw-tabs .wp-block-woocommerce-product-details ul.tabs { display: flex !important; flex-wrap: wrap; gap: 8px; margin: 0 0 18px !important; padding: 0 !important; border: 0 !important; list-style: none !important; }
+body.bafw-tabs .woocommerce-tabs ul.tabs::before, body.bafw-tabs .woocommerce-tabs ul.tabs::after, body.bafw-tabs .woocommerce-tabs ul.tabs li::before, body.bafw-tabs .woocommerce-tabs ul.tabs li::after, body.bafw-tabs .wp-block-woocommerce-product-details ul.tabs li::before, body.bafw-tabs .wp-block-woocommerce-product-details ul.tabs li::after { display: none !important; }
+body.bafw-tabs ul.tabs li { margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
+body.bafw-tabs ul.tabs li > a { display: inline-flex !important; align-items: center; gap: 8px; padding: 11px 18px !important; color: #3c3a57 !important; font-weight: 600; text-decoration: none !important; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+body.bafw-tabs ul.tabs li > a::before { content: ""; display: none; flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: no-repeat center / contain; mask: no-repeat center / contain; }
+/* Pills (default) */
+body.bafw-tabs--pills ul.tabs li > a { border: 1px solid #e7e4f6; border-radius: 12px; background: #f7f6fd; }
+body.bafw-tabs--pills ul.tabs li > a:hover { border-color: var(--bafw-tabs); color: var(--bafw-tabs) !important; }
+body.bafw-tabs--pills ul.tabs li.active > a, body.bafw-tabs--pills ul.tabs li > a[aria-selected="true"] { border-color: var(--bafw-tabs); background: var(--bafw-tabs); color: #fff !important; }
+/* Underline */
+html body.bafw-tabs--underline.bafw-tabs ul.tabs.wc-tabs, html body.bafw-tabs--underline.bafw-tabs ul.tabs { gap: 4px !important; border-bottom: 1px solid #e7e4f6 !important; }
+html body.bafw-tabs--underline.bafw-tabs ul.tabs li > a { margin-bottom: -1px; border-bottom: 3px solid transparent; border-radius: 0; }
+html body.bafw-tabs--underline.bafw-tabs ul.tabs li.active > a, html body.bafw-tabs--underline.bafw-tabs ul.tabs li > a[aria-selected="true"] { box-shadow: inset 0 -3px 0 var(--bafw-tabs) !important; color: var(--bafw-tabs) !important; }
+/* Boxed */
+html body.bafw-tabs--boxed.bafw-tabs ul.tabs.wc-tabs, html body.bafw-tabs--boxed.bafw-tabs ul.tabs { gap: 0 !important; overflow: hidden; border: 1px solid #e7e4f6 !important; border-radius: 12px; width: max-content; max-width: 100%; }
+body.bafw-tabs--boxed ul.tabs li + li > a { border-left: 1px solid #e7e4f6; }
+body.bafw-tabs--boxed ul.tabs li.active > a, body.bafw-tabs--boxed ul.tabs li > a[aria-selected="true"] { background: var(--bafw-tabs); color: #fff !important; }
+/* Content card */
+body.bafw-tabs .woocommerce-tabs .panel, body.bafw-tabs .woocommerce-Tabs-panel { box-sizing: border-box; margin: 0 0 24px !important; padding: 22px 24px !important; border: 1px solid #ece9fb; border-radius: 16px; background: #fff; }
+body.bafw-tabs .woocommerce-Tabs-panel > h2:first-child { margin-top: 0; }
+@media (max-width: 600px) { body.bafw-tabs ul.tabs li > a { padding: 9px 13px !important; font-size: .92em; } body.bafw-tabs--boxed ul.tabs { width: auto; } }

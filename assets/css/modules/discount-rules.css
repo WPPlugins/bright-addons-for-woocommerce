@@ -1,0 +1,20 @@
+:root { --bafw-tiers: #6a4dff; }
+.bafw-tiers { box-sizing: border-box; max-width: 460px; margin: 14px 0 18px; }
+.bafw-tiers__title { display: flex; align-items: center; gap: 10px; margin: 0 0 10px !important; color: #14122b; font-size: 1.05em; font-weight: 700; }
+.bafw-tiers__icon { display: inline-flex; color: var(--bafw-tiers); line-height: 0; }
+.bafw-tiers__icon svg { width: 22px; height: 22px; }
+.bafw-tiers--card { padding: 16px 18px; border-radius: 16px; background: color-mix(in srgb, var(--bafw-tiers) 8%, #fff); }
+.bafw-tiers__list { margin: 0 !important; padding: 0 !important; list-style: none !important; }
+.bafw-tiers__list li { display: flex; align-items: center; gap: 10px; margin: 0 !important; padding: 7px 8px; border-radius: 10px; color: #14122b; font-size: .95em; transition: background .15s ease; }
+.bafw-tiers__check { display: inline-flex; flex: none; color: var(--bafw-tiers); line-height: 0; }
+.bafw-tiers__check svg { width: 18px; height: 18px; }
+.bafw-tiers__text { flex: 1; }
+.bafw-tiers__each { color: #6b6b85; font-size: .92em; white-space: nowrap; }
+.bafw-tiers__row.is-active { background: #fff; box-shadow: 0 0 0 1.5px var(--bafw-tiers); }
+.bafw-tiers__row.is-active .bafw-tiers__each { color: var(--bafw-tiers); font-weight: 700; }
+.bafw-tiers__table { width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border: 1px solid color-mix(in srgb, var(--bafw-tiers) 25%, #fff); border-radius: 12px; font-size: .92em; }
+.bafw-tiers__table th, .bafw-tiers__table td { padding: 9px 12px; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--bafw-tiers) 12%, #fff); text-align: left; }
+.bafw-tiers__table tbody tr:last-child td { border-bottom: 0; }
+.bafw-tiers__table thead th { background: color-mix(in srgb, var(--bafw-tiers) 9%, #fff); color: #14122b; }
+.bafw-tiers__table tr.is-active td { background: color-mix(in srgb, var(--bafw-tiers) 6%, #fff); color: var(--bafw-tiers); font-weight: 700; }
+.bafw-savings th, .bafw-savings td { color: #12805c; }

@@ -1,0 +1,6 @@
+.bafw-thanks { margin: 0 0 24px; padding: 20px 22px; border-radius: 14px; background: rgba(106, 77, 255, 0.06); }
+.bafw-thanks__message > :first-child { margin-top: 0; }
+.bafw-thanks__message > :last-child { margin-bottom: 0; }
+.bafw-thanks__button { margin: 14px 0 0 !important; }
+.bafw-thanks__coupon { margin: 14px 0 0; padding: 14px; border: 2px dashed var(--bafw-accent); border-radius: 10px; text-align: center; }
+.bafw-thanks__coupon code { display: inline-block; margin: 6px 0; padding: 6px 12px; border-radius: 6px; background: var(--bafw-bg); font-size: 1.3em; font-weight: 700; letter-spacing: .08em; }

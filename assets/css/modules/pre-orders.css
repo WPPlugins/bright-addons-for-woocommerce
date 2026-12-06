@@ -1,0 +1,11 @@
+:root { --bafw-preorder: #6a4dff; }
+.bafw-preorder-badge { display: inline-flex; align-items: center; margin-left: 10px; padding: 4px 12px; border-radius: 8px; background: color-mix(in srgb, var(--bafw-preorder) 12%, #fff); color: var(--bafw-preorder); font-size: .62em; font-weight: 700; line-height: 1.3; vertical-align: middle; white-space: nowrap; }
+.wc-block-components-product-price .bafw-preorder-badge, .products .bafw-preorder-badge { font-size: .78em; }
+.bafw-preorder-card { display: flex; gap: 14px; align-items: flex-start; box-sizing: border-box; max-width: 520px; margin: 14px 0 18px; padding: 16px 18px; border: 1.5px solid color-mix(in srgb, var(--bafw-preorder) 35%, #fff); border-radius: 14px; background: color-mix(in srgb, var(--bafw-preorder) 6%, #fff); }
+.bafw-preorder-card__icon { display: inline-flex; flex: none; color: var(--bafw-preorder); line-height: 0; }
+.bafw-preorder-card__icon svg { width: 28px; height: 28px; }
+.bafw-preorder-card__body p { margin: 0 !important; }
+.bafw-preorder-card__title { margin-bottom: 4px !important; color: #14122b; font-size: 1.08em; font-weight: 700; line-height: 1.3; }
+.bafw-preorder-card__text { color: #4a4a68; font-size: .95em; line-height: 1.5; }
+.bafw-preorder-card__text strong { color: var(--bafw-preorder); }
+.bafw-pre-countdown { display: block; margin-top: 6px; color: var(--bafw-preorder); font-weight: 700; font-variant-numeric: tabular-nums; }

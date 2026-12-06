@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+	<defs>
+		<linearGradient id="baw-bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#6A4DFF"/>
+			<stop offset="0.55" stop-color="#8B45F5"/>
+			<stop offset="1" stop-color="#FF4D8D"/>
+		</linearGradient>
+		<radialGradient id="baw-glow" cx="0.25" cy="0.15" r="0.8">
+			<stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+			<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+		</radialGradient>
+	</defs>
+	<rect width="256" height="256" rx="58" fill="url(#baw-bg)"/>
+	<rect width="256" height="256" rx="58" fill="url(#baw-glow)"/>
+	<rect x="66" y="48" width="34" height="160" rx="17" fill="#fff"/>
+	<circle cx="136" cy="152" r="41" fill="none" stroke="#fff" stroke-width="34"/>
+	<path d="M180 50v-7a14 14 0 0 1 28 0v7" fill="none" stroke="#FFD66B" stroke-width="7" stroke-linecap="round"/>
+	<path d="M166 52h56a5 5 0 0 1 5 5.4l-3 31A6 6 0 0 1 218 94h-48a6 6 0 0 1-6-5.6l-3-31A5 5 0 0 1 166 52Z" fill="#FFD66B"/>
+	<circle cx="183" cy="64" r="4" fill="#8B45F5"/>
+	<circle cx="205" cy="64" r="4" fill="#8B45F5"/>
+</svg>

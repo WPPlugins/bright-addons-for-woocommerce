@@ -1,0 +1,21 @@
+:root { --bafw-buy-now: #6a4dff; }
+form.cart .bafw-buy-now, .bafw-buy-now { display: inline-flex !important; align-items: center; justify-content: center; gap: 8px; margin-left: 8px !important; background: var(--bafw-buy-now) !important; border: 2px solid var(--bafw-buy-now) !important; color: #fff !important; font-weight: 600; text-decoration: none; transition: filter .15s ease, transform .15s ease, box-shadow .15s ease; }
+.bafw-buy-now:hover { filter: brightness(1.08); box-shadow: 0 8px 20px -8px var(--bafw-buy-now); }
+.bafw-buy-now:active { transform: translateY(1px); }
+.bafw-buy-now__icon { display: inline-flex; line-height: 0; }
+.bafw-buy-now__icon svg { width: 1.15em; height: 1.15em; }
+/* Block themes: the Add to cart form is a grid. Keep Buy now in the same row as Add to cart. */
+.wc-block-add-to-cart-form form.cart:has(> .bafw-buy-now) { justify-content: start; }
+.wc-block-add-to-cart-form form.cart .bafw-buy-now { grid-column: auto; width: auto; white-space: nowrap; cursor: pointer; }
+.bafw-buy-now.disabled { opacity: .5; cursor: not-allowed; }
+/* Styles (Pro) */
+form.cart .bafw-buy-now.bafw-buy-now--outline, .bafw-buy-now.bafw-buy-now--outline { background: transparent !important; color: var(--bafw-buy-now) !important; }
+form.cart .bafw-buy-now.bafw-buy-now--text, .bafw-buy-now.bafw-buy-now--text { background: transparent !important; border-color: transparent !important; color: var(--bafw-buy-now) !important; box-shadow: none; text-decoration: underline; text-underline-offset: 4px; }
+form.cart .bafw-buy-now.bafw-buy-now--block, .wc-block-add-to-cart-form form.cart .bafw-buy-now.bafw-buy-now--block { display: flex !important; width: 100%; margin: 12px 0 0 !important; grid-column: 1 / -1; flex-basis: 100%; }
+form.cart:has(> .bafw-buy-now--block) { flex-wrap: wrap; }
+@media (max-width: 600px) {
+	form.cart .bafw-buy-now { margin: 8px 0 0 !important; width: 100%; }
+	.wc-block-add-to-cart-form form.cart .bafw-buy-now { grid-row: auto; grid-column: 1 / -1; }
+	.bafw-buy-now.bafw-buy-now--no-mobile { display: none !important; }
+}
+form.cart .bafw-buy-now.is-first { margin: 0 8px 0 0 !important; }

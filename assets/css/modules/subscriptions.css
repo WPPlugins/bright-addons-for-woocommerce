@@ -1,0 +1,28 @@
+:root { --bafw-sub: #6a4dff; }
+.bafw-sub-period { color: var(--bafw-sub); font-size: .62em; font-weight: 700; }
+.products .bafw-sub-period, .wc-block-grid .bafw-sub-period, .wp-block-woocommerce-product-template .bafw-sub-period { font-size: .9em; }
+.bafw-sub-extra { display: block; font-size: .5em; font-weight: 400; color: #6b6b85; }
+.bafw-sub-card { box-sizing: border-box; flex-basis: 100%; grid-column: 1 / -1; width: 100%; max-width: 520px; margin: 0 0 16px; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--bafw-sub) 18%, #fff); border-radius: 16px; background: color-mix(in srgb, var(--bafw-sub) 5%, #fff); }
+.bafw-sub-card__head { display: flex; align-items: center; gap: 12px; margin: 0 0 12px !important; }
+.bafw-sub-card__head strong { display: block; color: #14122b; font-size: 1.05em; }
+.bafw-sub-card__head small { display: block; color: #6b6b85; font-size: .88em; }
+.bafw-sub-card__icon { display: inline-flex; padding: 9px; border-radius: 12px; background: var(--bafw-sub); color: #fff; line-height: 0; }
+.bafw-sub-card__icon svg { width: 20px; height: 20px; }
+.bafw-sub-card__chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin: 0 !important; padding: 0 !important; list-style: none !important; }
+.bafw-sub-card__chips li { display: flex; align-items: center; gap: 8px; margin: 0 !important; padding: 9px 10px; border: 1px solid #ece9fb; border-radius: 10px; background: #fff; color: #14122b; font-size: .82em; font-weight: 600; line-height: 1.25; }
+.bafw-sub-card__chips li span { display: inline-flex; color: var(--bafw-sub); line-height: 0; }
+.bafw-sub-card__chips svg { width: 18px; height: 18px; }
+.bafw-sub-choice { display: grid; gap: 8px; margin: 0 0 12px; }
+.bafw-sub-choice label { position: relative; display: flex; align-items: center; gap: 12px; margin: 0; padding: 12px 14px; border: 1.5px solid #e4e1f3; border-radius: 12px; background: #fff; cursor: pointer; }
+.bafw-sub-choice label:has(input:checked) { border-color: var(--bafw-sub); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bafw-sub) 14%, transparent); }
+.bafw-sub-choice input { width: 20px; height: 20px; margin: 0; accent-color: var(--bafw-sub); }
+.bafw-sub-choice__text { display: flex; flex: 1; flex-direction: column; }
+.bafw-sub-choice__text strong { color: #14122b; }
+.bafw-sub-choice__text small { color: #6b6b85; }
+.bafw-sub-choice__badge { padding: 3px 10px; border-radius: 999px; background: #ff4d8d; color: #fff; font-size: .75em; font-weight: 700; white-space: nowrap; }
+.bafw-subs .button { margin: 2px 4px 2px 0; border-radius: 8px !important; }
+.bafw-sub-status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: #f0f0f4; color: #4a4a68; font-size: .85em; font-weight: 700; }
+.bafw-sub-status--active { background: #e6f7ee; color: #12805c; }
+.bafw-sub-status--on-hold, .bafw-sub-status--paused, .bafw-sub-status--pending { background: #fff4d6; color: #8a5a00; }
+.bafw-sub-status--cancelled, .bafw-sub-status--expired { background: #fde7e7; color: #b32d2e; }
+.bafw-sub-card strong, .bafw-sub-choice strong { font-weight: 700; }

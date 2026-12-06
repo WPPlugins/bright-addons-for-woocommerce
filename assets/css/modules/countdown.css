@@ -1,0 +1,27 @@
+:root { --bafw-countdown: #ff4d8d; }
+.bafw-countdown { box-sizing: border-box; margin: 10px 0 16px; color: var(--bafw-countdown); }
+.bafw-countdown__label { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.bafw-countdown__icon { display: inline-flex; line-height: 0; }
+.bafw-countdown__icon svg { width: 22px; height: 22px; }
+.bafw-countdown__time { font-variant-numeric: tabular-nums; }
+/* Boxes (default on product pages) */
+.bafw-countdown--boxes, .bafw-countdown--outlined, .bafw-countdown--circles { display: flex; flex-direction: column; gap: 12px; max-width: 420px; padding: 16px 18px; border-radius: 16px; background: color-mix(in srgb, var(--bafw-countdown) 9%, #fff); }
+.bafw-countdown--boxes .bafw-countdown__label, .bafw-countdown--outlined .bafw-countdown__label, .bafw-countdown--circles .bafw-countdown__label { font-size: 1.05em; color: #14122b; }
+.bafw-countdown--boxes .bafw-countdown__icon, .bafw-countdown--outlined .bafw-countdown__icon, .bafw-countdown--circles .bafw-countdown__icon { color: var(--bafw-countdown); }
+.bafw-countdown--boxes .bafw-countdown__time, .bafw-countdown--outlined .bafw-countdown__time, .bafw-countdown--circles .bafw-countdown__time { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.bafw-countdown__unit { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px 4px; border-radius: 12px; background: var(--bafw-countdown); color: #fff; line-height: 1.1; }
+.bafw-countdown__unit b { font-size: 1.6em; font-weight: 800; }
+.bafw-countdown__unit small { margin-top: 3px; font-size: .72em; opacity: .9; }
+.bafw-countdown--outlined .bafw-countdown__unit { border: 2px solid var(--bafw-countdown); background: #fff; color: var(--bafw-countdown); }
+.bafw-countdown--circles .bafw-countdown__unit { aspect-ratio: 1; border: 3px solid var(--bafw-countdown); border-radius: 50%; background: #fff; color: #14122b; }
+.bafw-countdown--circles .bafw-countdown__unit small { color: var(--bafw-countdown); }
+/* Inline (shop pages, and the Minimal style) */
+.bafw-countdown--inline { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--bafw-countdown) 10%, transparent); font-size: .92em; font-weight: 600; }
+.bafw-countdown--inline .bafw-countdown__time b { font-size: 1.1em; }
+.bafw-countdown--loop { display: flex; justify-content: center; margin: 4px auto 8px; padding: 4px 8px; font-size: .8em; }
+.bafw-countdown.is-ended .bafw-countdown__time { display: block; font-weight: 700; }
+.bafw-stock-progress { margin: 6px 0 12px; font-size: .88em; }
+.bafw-stock-progress__text { margin: 0 0 5px !important; font-weight: 600; }
+.bafw-stock-progress__track { height: 8px; overflow: hidden; border-radius: 4px; background: rgba(20, 18, 43, 0.1); }
+.bafw-stock-progress__track span { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--bafw-countdown), #ffb400); }
+@media (max-width: 480px) { .bafw-countdown__unit b { font-size: 1.3em; } }

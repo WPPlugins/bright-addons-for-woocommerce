@@ -1,0 +1,10 @@
+:root { --bafw-role: #6a4dff; }
+.bafw-role-card { display: inline-flex; flex-direction: column; gap: 6px; box-sizing: border-box; min-width: min(100%, 380px); padding: 14px 18px; border: 1.5px solid color-mix(in srgb, var(--bafw-role) 22%, #fff); border-radius: 16px; background: color-mix(in srgb, var(--bafw-role) 7%, #fff); line-height: 1.2; }
+.bafw-role-card__head { display: flex; align-items: center; gap: 8px; color: #14122b; font-size: .58em; font-weight: 700; }
+.bafw-role-card__icon { display: inline-flex; color: var(--bafw-role); line-height: 0; }
+.bafw-role-card__icon svg { width: 1.35em; height: 1.35em; }
+.bafw-role-card__save { margin-left: auto; padding: 3px 10px; border-radius: 999px; background: var(--bafw-role); color: #fff; font-size: .9em; white-space: nowrap; }
+.bafw-role-card__prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+.bafw-role-card__prices ins { color: var(--bafw-role); font-weight: 800; text-decoration: none; }
+.bafw-role-card__prices del { color: #8a86a8; font-size: .6em; }
+.bafw-role-card--simple { min-width: 0; padding: 0; border: 0; background: none; }

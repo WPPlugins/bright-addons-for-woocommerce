@@ -1,0 +1,46 @@
+:root { --bafw-opc: #6a4dff; }
+.bafw-opc { margin: 24px 0; }
+.bafw-opc__products { display: grid; gap: 10px; margin: 0 0 28px !important; padding: 0 !important; list-style: none !important; }
+.bafw-opc__item { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border: 1.5px solid #ece9fb; border-radius: 14px; background: #fff; transition: border-color .15s ease, box-shadow .15s ease; }
+.bafw-opc__item.is-in-cart { border-color: var(--bafw-opc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bafw-opc) 14%, transparent); }
+.bafw-opc__img img { display: block; width: 64px; height: 64px; object-fit: cover; border-radius: 10px; }
+.bafw-opc__info { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.bafw-opc__price { color: var(--bafw-opc); font-weight: 700; }
+.bafw-opc__item .button { padding: 9px 18px !important; border-radius: 10px !important; font-weight: 700; white-space: nowrap; }
+.bafw-opc__add { background: var(--bafw-opc) !important; border-color: var(--bafw-opc) !important; color: #fff !important; }
+.bafw-opc__remove { background: #fff !important; border: 1.5px solid #ddd9f0 !important; color: #4a4a68 !important; }
+.bafw-opc__heading { margin: 0 0 16px; font-size: 1.6em; font-weight: 800; }
+.bafw-opc__empty { padding: 22px; border: 1.5px dashed #ddd9f0; border-radius: 14px; text-align: center; color: #6b6b85; }
+.bafw-opc--product { clear: both; padding-top: 18px; }
+/* Checkout form: billing card and "Your order" card */
+.bafw-opc form.checkout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0 24px; align-items: start; }
+.bafw-opc form.checkout > * { grid-column: 1 / -1; }
+.bafw-opc form.checkout > #customer_details { grid-column: 1; grid-row: span 3; }
+.bafw-opc form.checkout > #order_review_heading, .bafw-opc form.checkout > #order_review { grid-column: 2; }
+.bafw-opc #customer_details, .bafw-opc #order_review { box-sizing: border-box; padding: 22px; border: 1px solid #ece9fb; border-radius: 18px; background: #fff; }
+.bafw-opc #order_review_heading { margin: 0 !important; padding: 22px 22px 0; border: 1px solid #ece9fb; border-bottom: 0; border-radius: 18px 18px 0 0; background: #fff; font-size: 1.25em; font-weight: 800; }
+.bafw-opc #order_review { border-top: 0; border-radius: 0 0 18px 18px; }
+.bafw-opc .col2-set .col-1, .bafw-opc .col2-set .col-2 { float: none !important; width: 100% !important; }
+.bafw-opc .col2-set h3 { font-size: 1.25em; font-weight: 800; }
+.bafw-opc form.checkout .input-text, .bafw-opc form.checkout select, .bafw-opc form.checkout textarea, .bafw-opc .select2-container .select2-selection { min-height: 44px; padding: 10px 12px; border: 1px solid #ddd9f0 !important; border-radius: 10px !important; background: #fff; box-sizing: border-box; }
+.bafw-opc form.checkout .input-text:focus, .bafw-opc form.checkout select:focus, .bafw-opc form.checkout textarea:focus { border-color: var(--bafw-opc) !important; outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--bafw-opc) 16%, transparent); }
+.bafw-opc form.checkout .form-row label { font-weight: 600; }
+.bafw-opc .woocommerce-checkout-review-order-table { border: 0 !important; }
+.bafw-opc .woocommerce-checkout-review-order-table th, .bafw-opc .woocommerce-checkout-review-order-table td { padding: 10px 0 !important; border-left: 0 !important; border-right: 0 !important; border-color: #f0eefa !important; background: none !important; }
+.bafw-opc .woocommerce-checkout-review-order-table .product-name { display: flex; align-items: center; gap: 10px; }
+.bafw-opc__thumb img { display: block; flex: none; width: 48px; height: 48px; object-fit: cover; border-radius: 8px; }
+.bafw-opc .woocommerce-checkout-review-order-table .order-total th, .bafw-opc .woocommerce-checkout-review-order-table .order-total td { font-size: 1.15em; font-weight: 800; }
+.bafw-opc #payment { margin-top: 12px; border-radius: 14px; background: #faf9ff !important; }
+.bafw-opc #payment ul.payment_methods { padding: 12px !important; border: 0 !important; }
+.bafw-opc #payment ul.payment_methods li { margin: 0 0 8px; padding: 10px 12px; border: 1px solid #ece9fb; border-radius: 10px; background: #fff; list-style: none; }
+.bafw-opc #payment ul.payment_methods li:has(input:checked) { border-color: var(--bafw-opc); }
+.bafw-opc #payment ul.payment_methods input { accent-color: var(--bafw-opc); }
+.bafw-opc #payment .place-order { padding: 12px !important; }
+.bafw-opc #place_order { float: none !important; width: 100%; padding: 15px 18px !important; border: 0 !important; border-radius: 12px !important; background: var(--bafw-opc) !important; color: #fff !important; font-size: 1.05em; font-weight: 700; }
+.bafw-opc #place_order::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 8px; vertical-align: -2px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center / contain no-repeat; }
+@media (max-width: 900px) {
+	.bafw-opc form.checkout { grid-template-columns: 1fr; }
+	.bafw-opc form.checkout > #customer_details, .bafw-opc form.checkout > #order_review_heading, .bafw-opc form.checkout > #order_review { grid-column: 1; grid-row: auto; }
+	.bafw-opc #order_review_heading { margin-top: 20px !important; }
+}
+@media (max-width: 600px) { .bafw-opc__item { flex-wrap: wrap; } }
